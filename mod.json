@@ -12,6 +12,10 @@
     {
       "repo_url": "https://github.com/Knutschbert/CTFVanilla",
       "version": ">=0.1.0"
+    },
+    {
+      "repo_url": "https://github.com/Knutschbert/NihiCore",
+      "version": ">=0.1.0"
     }
   ],
   "plugin_dependencies": []
