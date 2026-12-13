@@ -10,6 +10,18 @@ Chivalry 2 Maps reworked into CTF versions
 
 Documentation site: [https://Knutschbert.github.io/CTFVanilla/](https://Knutschbert.github.io/CTFVanilla/)
 
+
+Available Maps:
+- 🏟️ **The Grand Hippodrome of Askandir**
+- 🏰 **Courtyard**
+- ❄️ **Frozen Wreck**
+- ⚔️ **The Fighting Pit**
+- 🌲 **Darkforest Wall**
+- 🐎 **Tournament Grounds**
+- 🔥 **The Siege of Rudhelm**
+
+<img width="853" height="480" alt="HighresScreenshot00023 (Groß) (Klein)" src="https://github.com/user-attachments/assets/e8575be3-7af1-4700-b614-4274e65ed80d" />
+
 ---
 
 ## About this repository
