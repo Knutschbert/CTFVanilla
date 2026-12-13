@@ -12,7 +12,7 @@
   ],
   "mod_dependencies": [
     {
-      "repo_url": "https://github.com/Knutschbert/CTFVanilla",
+      "repo_url": "https://github.com/Chiv2-Community/ArgonSDK-Mods",
       "version": ">=0.1.0"
     },
     {
@@ -21,5 +21,5 @@
     }
   ],
   "plugin_dependencies": [],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
