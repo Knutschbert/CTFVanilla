@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Chiv2-Community/zero-infra-mod-registry/v1/schemas/mod.schema.json",
   "name": "CTFVanilla",
   "description": "Chivalry 2 Maps reworked into CTF versions",
+  "mod_type": "Shared", 
   "authors": [
     "Knutschbert"
   ],
@@ -9,8 +10,8 @@
   "image_urls": [],
   "mod_dependencies": [
     {
-      "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
-      "version": "0.1.0"
+      "repo_url": "https://github.com/Knutschbert/CTFVanilla",
+      "version": ">=0.1.0"
     }
   ],
   "plugin_dependencies": []
