@@ -7,7 +7,9 @@
     "Knutschbert"
   ],
   "icon_url": null,
-  "image_urls": [],
+  "image_urls": [
+    "https://github.com/user-attachments/assets/e8575be3-7af1-4700-b614-4274e65ed80d"
+  ],
   "mod_dependencies": [
     {
       "repo_url": "https://github.com/Knutschbert/CTFVanilla",
