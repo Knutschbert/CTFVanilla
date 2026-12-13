@@ -20,5 +20,6 @@
       "version": ">=0.1.0"
     }
   ],
-  "plugin_dependencies": []
+  "plugin_dependencies": [],
+  "version": "0.1.0"
 }
